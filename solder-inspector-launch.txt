@@ -1,0 +1,4 @@
+osascript <<'APPLESCRIPT'
+set projectPath to (POSIX path of (path to desktop folder)) & "solder-inspector/"
+set launchCommand to "cd " & quoted form of projectPath & " && " & quoted form of (projectPath & ".venv/bin/python") & " " & quoted form of (projectPath & "inspector_live.py") & " --camera 0"
+tell application "Terminal"
